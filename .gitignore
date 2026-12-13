@@ -1,0 +1,19 @@
+# Lean 4 / Lake build cache
+lean4/.lake/
+*.olean
+*.ilean
+*.trace
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated figure outputs & large raw simulation dumps
+figures/out/
+ns3_validation/ns3_results.json
+
+# OS / editor noise
+.DS_Store
+*.swp
+*~
